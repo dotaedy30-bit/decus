@@ -1,0 +1,276 @@
+.page {
+  max-width: var(--max-desktop-width);
+  margin: 0 auto;
+  padding: var(--space-lg) var(--space-md);
+  padding-bottom: calc(80px + var(--safe-area-bottom));
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-xl);
+}
+
+.notAuth {
+  max-width: 400px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-lg);
+  padding: var(--space-2xl) 0;
+  text-align: center;
+}
+
+.logoIcon {
+  color: var(--color-gold);
+}
+
+.notAuthTitle {
+  font-family: var(--font-heading);
+  font-size: 1.5rem;
+  color: var(--color-text);
+}
+
+.notAuthText {
+  color: var(--color-text-secondary);
+  font-size: 0.9rem;
+}
+
+.notAuthFields {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-md);
+}
+
+.header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-sm);
+  text-align: center;
+  padding-bottom: var(--space-lg);
+  border-bottom: 1px solid var(--color-border);
+}
+
+.greeting {
+  font-family: var(--font-heading);
+  font-size: 1.1rem;
+  color: var(--color-text);
+  margin-top: var(--space-sm);
+}
+
+.userEmail {
+  font-size: 0.85rem;
+  color: var(--color-text-secondary);
+}
+
+.userWhatsapp {
+  font-size: 0.85rem;
+  color: var(--color-text-secondary);
+}
+
+.badge {
+  padding: 4px 16px;
+  background: var(--color-gold-light);
+  color: var(--color-brown);
+  border-radius: var(--radius-full);
+  font-size: 0.78rem;
+  font-weight: 500;
+}
+
+.section {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-md);
+  padding-bottom: var(--space-lg);
+  border-bottom: 1px solid var(--color-border);
+}
+
+.sectionTitle {
+  font-family: var(--font-heading);
+  font-size: 1rem;
+  color: var(--color-gold);
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-xs);
+}
+
+.label {
+  font-size: 0.8rem;
+  font-weight: 500;
+  color: var(--color-text-secondary);
+}
+
+.input {
+  width: 100%;
+  padding: 12px var(--space-md);
+  background: var(--color-white);
+  border: 1.5px solid var(--color-border);
+  border-radius: var(--radius-sm);
+  font-size: 0.9rem;
+  transition: border-color var(--transition-fast);
+}
+
+.input:focus {
+  border-color: var(--color-gold);
+}
+
+.row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-md);
+}
+
+.saveBtn {
+  width: 100%;
+  padding: 14px;
+  background: var(--color-gold);
+  color: var(--color-white);
+  border-radius: var(--radius-sm);
+  font-weight: 600;
+  font-size: 0.95rem;
+  transition: background var(--transition-fast);
+}
+
+.saveBtn:hover {
+  background: var(--color-brown-light);
+}
+
+.menu {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  background: var(--color-white);
+  border-radius: var(--radius-card);
+  box-shadow: var(--shadow-soft);
+  overflow: hidden;
+}
+
+.menuItem {
+  display: flex;
+  align-items: center;
+  gap: var(--space-md);
+  padding: var(--space-md) var(--space-lg);
+  color: var(--color-text);
+  font-size: 0.9rem;
+  transition: background var(--transition-fast);
+  border-bottom: 1px solid var(--color-border);
+  text-decoration: none;
+}
+
+.menuItem:last-child {
+  border-bottom: none;
+}
+
+.menuItem:hover {
+  background: var(--color-ivory);
+}
+
+.menuArrow {
+  margin-left: auto;
+  color: var(--color-text-light);
+  transition: transform var(--transition-fast);
+}
+
+.menuArrowOpen {
+  transform: rotate(90deg);
+}
+
+.menuDanger {
+  color: var(--color-error);
+}
+
+.menuDanger:hover {
+  background: rgba(196, 122, 122, 0.08);
+}
+
+.addressExpand {
+  padding: 0 var(--space-lg) var(--space-md);
+  font-size: 0.85rem;
+  color: var(--color-text-secondary);
+}
+
+.installSection {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-sm);
+  padding: var(--space-md);
+}
+
+.installBtn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-sm);
+  width: 100%;
+  padding: 12px var(--space-md);
+  border: 1px solid var(--color-gold);
+  background: var(--color-gold);
+  color: var(--color-white);
+  font-size: 0.85rem;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  border-radius: var(--radius-full);
+  cursor: pointer;
+  transition: background var(--transition-fast);
+}
+
+.installBtn:hover {
+  background: var(--color-brown);
+  border-color: var(--color-brown);
+}
+
+.howToInstallBtn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-sm);
+  width: 100%;
+  padding: 12px var(--space-md);
+  border: 1px solid var(--color-border);
+  background: none;
+  color: var(--color-text-secondary);
+  font-size: 0.85rem;
+  font-weight: 500;
+  border-radius: var(--radius-full);
+  cursor: pointer;
+  transition: background var(--transition-fast);
+}
+
+.howToInstallBtn:hover {
+  background: var(--color-nude);
+}
+
+.primaryBtn {
+  width: 100%;
+  padding: 14px;
+  background: var(--color-gold);
+  color: var(--color-white);
+  border-radius: var(--radius-sm);
+  font-weight: 600;
+  font-size: 0.95rem;
+}
+
+.secondaryBtn {
+  width: 100%;
+  padding: 14px;
+  background: transparent;
+  color: var(--color-gold);
+  border: 1.5px solid var(--color-gold);
+  border-radius: var(--radius-sm);
+  font-weight: 500;
+  font-size: 0.9rem;
+}
+
+.secondaryBtn:hover {
+  background: var(--color-ivory);
+}
+
+@media (min-width: 768px) {
+  .page {
+    max-width: 600px;
+  }
+}

@@ -1,0 +1,73 @@
+.timeline {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+  position: relative;
+  padding-left: 24px;
+}
+
+.step {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-md);
+  position: relative;
+  padding: var(--space-sm) 0;
+}
+
+.dot {
+  width: 14px;
+  height: 14px;
+  border-radius: var(--radius-full);
+  flex-shrink: 0;
+  position: relative;
+  z-index: 1;
+  margin-top: 3px;
+  background: var(--color-nude);
+  border: 2px solid var(--color-border);
+  transition: all var(--transition-normal);
+}
+
+.line {
+  position: absolute;
+  left: 5px;
+  top: 20px;
+  width: 2px;
+  height: calc(100% - 4px);
+  background: var(--color-border);
+  z-index: 0;
+}
+
+.completed .dot {
+  background: var(--color-brown);
+  border-color: var(--color-brown);
+}
+
+.completed .line {
+  background: var(--color-brown);
+}
+
+.current .dot {
+  background: var(--color-gold);
+  border-color: var(--color-gold);
+  box-shadow: 0 0 0 4px var(--color-gold-light);
+}
+
+.current .label {
+  font-weight: 600;
+  color: var(--color-gold);
+}
+
+.completed .label {
+  color: var(--color-brown);
+  font-weight: 500;
+}
+
+.future .label {
+  color: var(--color-text-light);
+}
+
+.label {
+  font-size: 0.85rem;
+  color: var(--color-text-secondary);
+  padding-top: 2px;
+}

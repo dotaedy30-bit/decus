@@ -1,0 +1,138 @@
+.carousel {
+  position: relative;
+  width: 100%;
+  overflow: hidden;
+  background: var(--color-champagne);
+  border-radius: var(--radius-lg);
+  user-select: none;
+  touch-action: pan-y;
+}
+
+.slide {
+  position: relative;
+  aspect-ratio: 16 / 9;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top, rgba(44, 24, 16, 0.65) 0%, transparent 50%);
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  padding: var(--space-lg);
+}
+
+.title {
+  font-family: var(--font-serif);
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--color-white);
+  margin-bottom: var(--space-xs);
+}
+
+.subtitle {
+  font-size: 0.875rem;
+  color: var(--color-gold-light);
+  margin-bottom: var(--space-xs);
+}
+
+.price {
+  font-size: 0.8125rem;
+  color: var(--color-white);
+  opacity: 0.8;
+  margin-bottom: var(--space-md);
+}
+
+.cta {
+  display: inline-flex;
+  align-items: center;
+  align-self: flex-start;
+  background: var(--color-gold);
+  color: var(--color-white);
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  padding: var(--space-sm) var(--space-lg);
+  border-radius: var(--radius-full);
+  transition: background var(--transition-fast);
+}
+
+.cta:hover {
+  background: var(--color-brown);
+}
+
+.arrow {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.9);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--color-brown);
+  box-shadow: var(--shadow-soft);
+  transition: all var(--transition-fast);
+  z-index: 2;
+}
+
+.arrow:hover {
+  background: var(--color-white);
+  box-shadow: var(--shadow-card);
+}
+
+.arrowLeft {
+  left: var(--space-sm);
+}
+
+.arrowRight {
+  right: var(--space-sm);
+}
+
+.dots {
+  position: absolute;
+  bottom: var(--space-sm);
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  gap: var(--space-sm);
+  z-index: 2;
+}
+
+.dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.4);
+  transition: all var(--transition-fast);
+}
+
+.dotActive {
+  background: var(--color-gold);
+  width: 24px;
+  border-radius: var(--radius-full);
+}
+
+@media (max-width: 768px) {
+  .arrow {
+    display: none;
+  }
+
+  .slide {
+    aspect-ratio: 4 / 3;
+  }
+}

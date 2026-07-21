@@ -1,0 +1,37 @@
+# Dependencies and generated builds
+node_modules/
+dist/
+dev-dist/
+.vite/
+coverage/
+.cache/
+
+# Environment, credentials, and local configuration
+.env
+.env.*
+!.env.example
+*.local
+*.key
+*.pem
+
+# Logs and temporary files
+*.log
+*.tmp
+*.temp
+*.bak
+*.swp
+test_*.png
+generate_icons.py
+process_image.py
+
+# Local tooling and editors
+.agents/
+.codex/
+.mimocode/
+.idea/
+.vscode/
+
+# Operating-system files
+.DS_Store
+Thumbs.db
+Desktop.ini

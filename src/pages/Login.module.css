@@ -1,0 +1,125 @@
+.page {
+  max-width: 400px;
+  margin: 0 auto;
+  padding: var(--space-2xl) var(--space-md);
+  min-height: 100dvh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-lg);
+  padding-bottom: calc(80px + var(--safe-area-bottom));
+}
+
+.logo {
+  color: var(--color-gold);
+  margin-bottom: var(--space-sm);
+}
+
+.title {
+  font-family: var(--font-heading);
+  font-size: 1.6rem;
+  color: var(--color-text);
+}
+
+.form {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-md);
+}
+
+.errorBox {
+  padding: 12px var(--space-md);
+  background: rgba(196, 122, 122, 0.1);
+  border: 1px solid var(--color-error);
+  border-radius: var(--radius-sm);
+  color: var(--color-error);
+  font-size: 0.85rem;
+  text-align: center;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-xs);
+}
+
+.label {
+  font-size: 0.85rem;
+  font-weight: 500;
+  color: var(--color-text);
+}
+
+.input {
+  width: 100%;
+  padding: 14px var(--space-md);
+  background: var(--color-white);
+  border: 1.5px solid var(--color-border);
+  border-radius: var(--radius-sm);
+  font-size: 0.9rem;
+  transition: border-color var(--transition-fast);
+}
+
+.input:focus {
+  border-color: var(--color-gold);
+}
+
+.submitBtn {
+  width: 100%;
+  padding: 14px;
+  background: var(--color-gold);
+  color: var(--color-white);
+  border-radius: var(--radius-sm);
+  font-weight: 600;
+  font-size: 0.95rem;
+  transition: background var(--transition-fast);
+  margin-top: var(--space-sm);
+}
+
+.submitBtn:hover:not(:disabled) {
+  background: var(--color-brown-light);
+}
+
+.submitBtn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.links {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-md);
+  width: 100%;
+}
+
+.forgotBtn {
+  font-size: 0.85rem;
+  color: var(--color-text-secondary);
+  text-decoration: underline;
+  transition: color var(--transition-fast);
+}
+
+.forgotBtn:hover {
+  color: var(--color-gold);
+}
+
+.registerLink {
+  font-size: 0.9rem;
+  color: var(--color-gold);
+  font-weight: 500;
+  transition: color var(--transition-fast);
+}
+
+.registerLink:hover {
+  color: var(--color-brown);
+}
+
+.demoHint {
+  font-size: 0.78rem;
+  color: var(--color-text-light);
+  text-align: center;
+  font-style: italic;
+  margin-top: auto;
+  padding: var(--space-md);
+}

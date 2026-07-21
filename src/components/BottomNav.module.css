@@ -1,0 +1,83 @@
+.nav {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  z-index: var(--z-bottom-nav);
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  align-items: stretch;
+  height: var(--bottom-nav-height);
+  padding-bottom: var(--safe-area-bottom);
+  background-color: var(--color-cream);
+  border-top: 1px solid var(--color-border);
+  box-shadow: var(--shadow-top);
+}
+
+.tab {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 2px;
+  padding: 4px 0;
+  border: none;
+  background: none;
+  color: var(--color-text-secondary);
+  cursor: pointer;
+  transition: color var(--transition-fast);
+  position: relative;
+}
+
+.tab:hover {
+  color: var(--color-brown);
+}
+
+.tabActive {
+  color: var(--color-gold);
+}
+
+.icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  width: 24px;
+  height: 24px;
+}
+
+.tabActive .icon {
+  color: var(--color-gold);
+  transform: scale(1.1);
+}
+
+.label {
+  font-size: 10px;
+  font-weight: 500;
+  line-height: 1;
+  letter-spacing: 0.3px;
+}
+
+.tabActive .label {
+  font-weight: 700;
+  color: var(--color-gold-dark, var(--color-gold));
+}
+
+.badge {
+  position: absolute;
+  top: -4px;
+  right: -6px;
+  min-width: 16px;
+  height: 16px;
+  padding: 0 4px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 9px;
+  font-weight: 600;
+  color: var(--color-white);
+  background-color: var(--color-gold);
+  border-radius: var(--radius-full);
+  line-height: 1;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.2);
+}
